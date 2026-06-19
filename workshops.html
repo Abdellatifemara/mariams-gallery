@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Workshops &amp; Booking — Mariam's Gallery</title>
+<meta name="description" content="Finger-painting art-therapy workshops in Maadi, Cairo. No brushes — just your hands, some jazz, and a canvas that's only yours. From 500 EGP, materials included. Book a seat." />
+<link rel="icon" href="brand/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html"><img src="brand/logo.png" alt="" /><span>Mariam's Gallery</span></a>
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="work.html">Work</a>
+    <a href="workshops.html" aria-current="page">Workshops</a>
+    <a href="workshops.html#book" class="nav__book">Book a seat</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span></button>
+</header>
+
+<main>
+
+  <div class="page-head">
+    <p class="eyebrow"><i>01</i> Paint · Create · Connect</p>
+    <h1>Finger-painting workshops</h1>
+    <p>An evening with no rules and no brushes — just some jazz, your hands in the colour, and a canvas that's only yours. As much art therapy as it is painting.</p>
+  </div>
+
+  <!-- WHAT TO EXPECT -->
+  <section class="section feature" id="expect">
+    <div class="feature__media">
+      <img src="art/06-CdT63CXNaso-s2-group.jpg" alt="A workshop group holding the sunsets they painted, under string lights" loading="lazy" />
+    </div>
+    <div class="feature__body">
+      <h2>What to expect</h2>
+      <p>We start with a blank canvas and a little courage. I'll guide you, but there's no wrong way to do it — you dip your fingers, you smudge, you build it up. Most people arrive nervous and leave grinning, holding a painting they didn't think they had in them.</p>
+      <ul class="facts">
+        <li><span>Where</span> Maadi &amp; pop-ups (Soul Lounge, Ahimsa)</li>
+        <li><span>Price</span> from 500 EGP — materials included</li>
+        <li><span>Friends</span> bring one and you both get a discount</li>
+        <li><span>You leave with</span> your canvas, and a clearer head</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="quote-band">
+    <blockquote>“Paint, relax, and enjoy — <em>no negative energy</em> around.”</blockquote>
+  </section>
+
+  <!-- BOOKING / CONTACT FORM -->
+  <section class="section book" id="book">
+    <div class="book__grid">
+      <div class="book__intro">
+        <p class="eyebrow"><i>02</i> Say hello</p>
+        <h2>Book a seat, or just ask.</h2>
+        <p>Tell me a little about what you're after — a workshop, a painting, a commission, candles — and I'll get back to you. Prefer to chat? A DM works too.</p>
+        <p class="book__links">
+          <a href="https://www.instagram.com/mariamsgallery/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://www.tiktok.com/@mariamsgallery06" target="_blank" rel="noopener">TikTok ↗</a>
+        </p>
+        <p class="book__loc">Maadi, Cairo · @mariamsgallery</p>
+      </div>
+
+      <form class="form" id="contactForm" action="https://formsubmit.co/REPLACE-WITH-MARIAM-EMAIL" method="POST">
+        <input type="hidden" name="_subject" value="New message from mariamsgallery.com" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required placeholder="e.g. Nour" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="you@email.com" />
+        </div>
+        <div class="field">
+          <label for="interest">I'm interested in</label>
+          <select id="interest" name="interest">
+            <option>A workshop seat</option>
+            <option>A painting or commission</option>
+            <option>Candles &amp; prints</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me what you have in mind…"></textarea>
+        </div>
+        <button type="submit" class="btn">Send message</button>
+        <p class="form__note" id="formNote" hidden>Thanks — I'll be in touch soon. ♥</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <a class="logo logo--foot" href="index.html"><img src="brand/logo.png" alt="" /><span>Mariam's Gallery</span></a>
+  <p class="foot-tag">Paint. Create. Connect.</p>
+  <small>Maadi, Cairo &middot; <a href="https://www.instagram.com/mariamsgallery/" target="_blank" rel="noopener">@mariamsgallery</a> &middot; <a href="https://www.tiktok.com/@mariamsgallery06" target="_blank" rel="noopener">TikTok</a></small>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

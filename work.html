@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Work — Mariam's Gallery</title>
+<meta name="description" content="Original paintings by Mariam Elessily — oil & acrylic on canvas. Originals and commissions, Maadi, Cairo." />
+<link rel="icon" href="brand/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html"><img src="brand/logo.png" alt="" /><span>Mariam's Gallery</span></a>
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="work.html" aria-current="page">Work</a>
+    <a href="workshops.html">Workshops</a>
+    <a href="workshops.html#book" class="nav__book">Book a seat</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span></button>
+</header>
+
+<main>
+  <div class="page-head">
+    <h1>Selected work</h1>
+    <p>Oil &amp; acrylic on canvas. Each piece is one of one — originals and commissions available. Tap any piece to enlarge.</p>
+  </div>
+
+  <section class="section">
+    <div class="gallery">
+      <figure class="card">
+        <img src="art/04-B-KJgaVBe2W.jpg" alt="In Bloom — an oil painting built up with thick impasto strokes" loading="lazy" />
+        <figcaption>
+          <span class="card__title">In Bloom</span>
+          <span class="card__meta">Oil &amp; impasto</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card">
+        <img src="art/03-CNfQO4VBhuN.jpg" alt="Undertow — an acrylic painting on canvas with flowing, layered colour" loading="lazy" />
+        <figcaption>
+          <span class="card__title">Undertow</span>
+          <span class="card__meta">Acrylic on canvas</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card">
+        <img src="art/08-B8_NckvhAZd-mostlikes.jpg" alt="فَنّي — Letters &amp; Light, an acrylic painting weaving Arabic letterforms into warm light" loading="lazy" />
+        <figcaption>
+          <span class="card__title">فَنّي — Letters &amp; Light</span>
+          <span class="card__meta">Acrylic · most-loved</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card">
+        <img src="art/01-DUJmG2IiI61.jpg" alt="Afternoon — an impressionist oil painting in soft daylight tones" loading="lazy" />
+        <figcaption>
+          <span class="card__title">Afternoon</span>
+          <span class="card__meta">Impressionist oil</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card">
+        <img src="art/02-DRBCqdQiOPi.jpg" alt="Nightcap — an oil painting on canvas in deep, quiet evening colours" loading="lazy" />
+        <figcaption>
+          <span class="card__title">Nightcap</span>
+          <span class="card__meta">Oil on canvas</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card">
+        <img src="art/05-DXudcVSjNZs-s3-candle.jpg" alt="Candles and small prints arranged together, ready to take home" loading="lazy" />
+        <figcaption>
+          <span class="card__title">Candles &amp; prints</span>
+          <span class="card__meta">Take a piece home</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <p>Found something you love, or have a wall waiting for its own piece?</p>
+    <a class="btn" href="workshops.html#book">Ask about a piece</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <a class="logo logo--foot" href="index.html"><img src="brand/logo.png" alt="" /><span>Mariam's Gallery</span></a>
+  <p class="foot-tag">Paint. Create. Connect.</p>
+  <small>Maadi, Cairo &middot; <a href="https://www.instagram.com/mariamsgallery/" target="_blank" rel="noopener">@mariamsgallery</a> &middot; <a href="https://www.tiktok.com/@mariamsgallery06" target="_blank" rel="noopener">TikTok</a></small>
+</footer>
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__close" aria-label="Close">✕</button>
+  <img src="" alt="" id="lbImg" />
+  <p id="lbCap"></p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
